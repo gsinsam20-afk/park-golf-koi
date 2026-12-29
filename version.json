@@ -1,7 +1,7 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.2.0",
   "min": "1.0.0",
-  "note": "구장 날씨와 코스·대회 정보가 새로 추가되고, 앱을 열 때 새 버전을 알려 드려요.",
+  "note": "전국 파크골프장 571곳(공인인증 10곳) 정보와 지역·초성 검색, 516곳 구장 날씨 연동이 새로 추가되었어요.",
   "playStoreUrl": "https://play.google.com/apps/testing/com.koicore.parkgolf",
   "updatedAt": "2026-12-29"
 }
